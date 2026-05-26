@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ford - Contato</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html">
+            <img src="img/logo-ford-256.png" alt="Logo Ford" class="logo">
+        </a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="lancamento.html">Lançamento</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="contato-wrapper">
+            <div class="contato-imagem">
+                <img src="img/storm1.png" alt="Ford Ranger Storm">
+            </div>
+
+            <section class="formulario-contato">
+                <h2>Sobre Você</h2>
+                <form id="formContato" onsubmit="event.preventDefault(); Enviar();">
+
+                    <input type="text"  id="nomeid" name="nome"      placeholder="Nome*"      required>
+                    <input type="email" name="email"     placeholder="E-mail*"    required> 
+                    <input type="tel"   name="tel"       placeholder="Telefone*"  required>
+
+                    <select name="motivo" required>
+                        <option value="" disabled selected hidden>Motivo do contato</option>
+                        <option value="elogio">Elogio</option>
+                        <option value="reclamacao">Reclamação</option>
+                        <option value="solicitacao">Solicitação</option>
+                    </select>
+
+                    <textarea name="mensagem" placeholder="Sua mensagem*" rows="4" required></textarea>
+
+                    <button type="submit" class="btn-enviar">Enviar</button>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="social-links">
+            Redes Sociais
+            <a href="https://www.facebook.com/FordBrasil/" target="_blank">
+                <img src="img/facebook-50.png" alt="Facebook" class="icone-social">
+            </a>
+            <a href="https://www.instagram.com/fordbrasil/" target="_blank">
+                <img src="img/instagram-logo-50.png" alt="Instagram" class="icone-social"> </a>
+
+            <a href="https://www.youtube.com/fordbrasil" target="_blank">
+                <img src="img/youtube-squared-50.png" alt="YouTube" class="icone-social"> </a>
+        </div>
+        <p>Copyright © 2026 Ford Motor Company - Todos os direitos reservados</p>
+        <img src="img/ford-96.png" alt="Ford Logo Small" class="logo-f">
+    </footer>
+
+    <script src="js/form.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ford - Lançamento</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html">
+            <img src="img/logo-ford-256.png" alt="Logo Ford" class="logo">
+        </a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="lancamento.html">Lançamento</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="video-promo">
+            <iframe src="https://www.youtube.com/embed/vQsryuNmsL0" frameborder="0" allowfullscreen></iframe>
+        </section>
+
+        <section class="resumo-veiculo">
+            <p>A Ford Ranger consolida-se como uma picape média de grande versatilidade no mercado. Unindo uma excelente capacidade off-road e a durabilidade necessária para o trabalho pesado, ela equilibra perfeitamente essa robustez com o conforto e a tecnologia de um carro de passeio moderno, sendo ideal para qualquer tipo de uso.</p>
+        </section>
+
+        <section class="comparativo-visual">
+            <div class="card-veiculo">
+                <img src="img/XL Cabine.jpg" alt="Ranger XL">
+                <div class="detalhes-veiculo">
+                    <input type="checkbox" id="modelo1">
+                    <label for="modelo1">
+                        <span class="nome-modelo">XL Cabine Simples 2.2 Diesel 4x4 MT 2022</span>
+                        <span class="preco-modelo">Preço Sugerido: R$ 193.090</span>
+                    </label>
+                    <img src="img/info.png" alt="Informações" class="icone-info-img">
+                </div>
+            </div>
+
+            <div class="card-veiculo">
+                <img src="img/xls 2.2 diesel.jpg" alt="Ranger XLS">
+                <div class="detalhes-veiculo">
+                    <input type="checkbox" id="modelo2">
+                    <label for="modelo2">
+                        <span class="nome-modelo">XLS 2.2 Diesel 4x4 AT 2022</span>
+                        <span class="preco-modelo">Preço Sugerido: R$ 228.490</span>
+                    </label>
+                    <img src="img/info.png" alt="Informações" class="icone-info-img">
+                </div>
+            </div>
+
+            <div class="card-veiculo">
+                <img src="img/storm.jpg" alt="Ranger Storm">
+                <div class="detalhes-veiculo">
+                    <input type="checkbox" id="modelo3">
+                    <label for="modelo3">
+                        <span class="nome-modelo">Storm 3.2 Diesel 4x4 AT 2022</span>
+                        <span class="preco-modelo">Preço Sugerido: R$ 255.790</span>
+                    </label>
+                    <img src="img/info.png" alt="Informações" class="icone-info-img">
+                </div>
+            </div>
+        </section>
+
+        <button type="button" class="btn-comparar" onclick="ShowCompare()">Comparar Carros</button>
+
+        <!-- Pop-up de Comparação -->
+        <div id="compare" class="modal-comparacao" style="display: none;">
+            <div class="modal-content">
+                <span class="close" onclick="HideCompare()">&times;</span>
+                <h2>Comparação de Veículos</h2>
+                <table id="tabela-comparativa">
+                    <thead>
+                        <tr>
+                            <th>Atributos</th>
+                            <th id="comp-nome-1">Carro 1</th>
+                            <th id="comp-nome-2">Carro 2</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Imagem</td>
+                            <td id="comp-img-1"></td>
+                            <td id="comp-img-2"></td>
+                        </tr>
+                        <tr>
+                            <td>Preço Sugerido</td>
+                            <td id="comp-preco-1"></td>
+                            <td id="comp-preco-2"></td>
+                        </tr>
+                        <tr>
+                            <td>Altura da caçamba (mm)</td>
+                            <td id="comp-alt-cacamba-1"></td>
+                            <td id="comp-alt-cacamba-2"></td>
+                        </tr>
+                        <tr>
+                            <td>Altura do veículo (mm)</td>
+                            <td id="comp-alt-veiculo-1"></td>
+                            <td id="comp-alt-veiculo-2"></td>
+                        </tr>
+                        <tr>
+                            <td>Altura livre do solo (mm)</td>
+                            <td id="comp-alt-solo-1"></td>
+                            <td id="comp-alt-solo-2"></td>
+                        </tr>
+                        <tr>
+                            <td>Capacidade de carga (Kg)</td>
+                            <td id="comp-cap-carga-1"></td>
+                            <td id="comp-cap-carga-2"></td>
+                        </tr>
+                        <tr>
+                            <td>Motor</td>
+                            <td id="comp-motor-1"></td>
+                            <td id="comp-motor-2"></td>
+                        </tr>
+                        <tr>
+                            <td>Potência (cv)</td>
+                            <td id="comp-potencia-1"></td>
+                            <td id="comp-potencia-2"></td>
+                        </tr>
+                        <tr>
+                            <td>Volume da caçamba (L)</td>
+                            <td id="comp-vol-cacamba-1"></td>
+                            <td id="comp-vol-cacamba-2"></td>
+                        </tr>
+                        <tr>
+                            <td>Roda</td>
+                            <td id="comp-roda-1"></td>
+                            <td id="comp-roda-2"></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="social-links">
+            Redes Sociais
+            <a href="https://www.facebook.com/FordBrasil/" target="_blank">
+                <img src="img/facebook-50.png" alt="Facebook" class="icone-social">
+            </a>
+            <a href="https://www.instagram.com/fordbrasil/" target="_blank">
+                <img src="img/instagram-logo-50.png" alt="Instagram" class="icone-social"> </a>
+
+            <a href="https://www.youtube.com/fordbrasil" target="_blank">
+                <img src="img/youtube-squared-50.png" alt="YouTube" class="icone-social"> </a>
+        </div>
+        <p>Copyright © 2026 Ford Motor Company - Todos os direitos reservados</p>
+        <img src="img/ford-96.png" alt="Ford Logo Small" class="logo-f">
+    </footer>
+
+    <script src="js/compare.js"></script>
+    <script>
+        // Instanciação dos carros com dados baseados no PDF
+        const rangerXL = new Car("XL Cabine Simples 2.2 Diesel 4x4 MT 2022", "R$ 193.090", 511, 1821, 232, 1234, "2.2", 160, 1420, "Aço 16\"", "img/XL Cabine.jpg");
+        const rangerXLS = new Car("XLS 2.2 Diesel 4x4 AT 2022", "R$ 228.490", 511, 1821, 232, 1014, "2.2", 160, 1180, "Liga Leve 17\"", "img/xls 2.2 diesel.jpg");
+        const rangerStorm = new Car("Storm 3.2 Diesel 4x4 AT 2022", "R$ 255.790", 511, 1821, 232, 1040, "3.2", 200, 1180, "Liga Leve 17\"", "img/storm.jpg");
+
+        // Eventos dos checkboxes
+        document.getElementById("modelo1").addEventListener("change", function() { SetCarToCompare(this, rangerXL); });
+        document.getElementById("modelo2").addEventListener("change", function() { SetCarToCompare(this, rangerXLS); });
+        document.getElementById("modelo3").addEventListener("change", function() { SetCarToCompare(this, rangerStorm); });
+    </script>
+</body>
+
+</html>

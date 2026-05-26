@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ford - Home</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html">
+            <img src="img/logo-ford-256.png" alt="Logo Ford" class="logo">
+        </a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="lancamento.html">Lançamento</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="destaque">
+            <div class="carousel-container">
+                <div id="Carousel">
+                    <a href="lancamento.html"> 
+                        <img src="img/imagem_1.jpg" alt="Nova Ford Ranger" class="img-produto">
+                    </a>
+                </div>
+                <!-- Setas de navegação -->
+                <button class="prev" onclick="Carousel.Prev()">&#10094;</button>
+                <button class="next" onclick="Carousel.Next()">&#10095;</button>
+                
+                <!-- Indicadores (bolinhas) -->
+                <div class="carousel-dots"></div>
+            </div>
+            <div id="carousel-title" class="texto-informativo">
+                Está é a nova Ranger Ford 2022. Verifique novidades <a href="lancamento.html"> aqui </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="social-links">
+            <p> Redes Sociais</p>
+            <a href="https://www.facebook.com/FordBrasil/" target="_blank">
+                <img src="img/facebook-50.png" alt="Facebook" class="icone-social">
+            </a>
+            <a href="https://www.instagram.com/fordbrasil/" target="_blank">
+                <img src="img/instagram-logo-50.png" alt="Instagram" class="icone-social"> </a>
+
+            <a href="https://www.youtube.com/fordbrasil" target="_blank">
+                <img src="img/youtube-squared-50.png" alt="YouTube" class="icone-social"> </a>
+        </div>
+        <p>Copyright © 2026 Ford Motor Company - Todos os direitos reservados</p>
+        <img src="img/ford-96.png" alt="Ford Logo Small" class="logo-f">
+    </footer>
+
+    <script src="js/carousel.js"></script>
+    <script>
+        // Inicialização do carrossel com os dados das imagens
+        carouselArr.push(new Carousel("img/imagem_1.jpg", "Esta é a nova Ranger Ford 2022. Verifique novidades <a href='lancamento.html'> aqui </a>", "lancamento.html"));
+        carouselArr.push(new Carousel("img/imagem_2.jpg", "Conheça as versões da Ford Ranger. <a href='#'> Saiba mais </a>", "#"));
+        carouselArr.push(new Carousel("img/imagem_3.jpg", "Ford Ranger: Robustez e tecnologia. <a href='lancamento.html'> Confira </a>", "lancamento.html"));
+        
+        Carousel.Start(carouselArr);
+    </script>
+</body>
+
+</html>
